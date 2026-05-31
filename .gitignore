@@ -1,0 +1,15 @@
+# Игнорируем папки сборки CMake
+build/
+out/
+bin/
+
+# Игнорируем настройки Visual Studio / IDE
+.vs/
+*.user
+*.sln
+
+# Игнорируем скомпилированные файлы
+*.exe
+*.dll
+*.lib
+*.obj
